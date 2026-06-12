@@ -1,0 +1,34 @@
+### Prueba de funcionamiento
+GET http://localhost:3000/
+Accept: application/json
+
+### Post - Crear una nueva prenda 
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "name": "Camiseta Dry-fit",
+    "price": "5000",
+    "stock": 50
+}
+
+### Get - obtener todas las prendas del inventario 
+GET http://localhost:3000/api/products
+Accept: application/json
+
+### Get by id -
+GET http://localhost:3000/api/products/1
+Accept: application/application/json
+
+### Put - Actualizar: 
+PUT http://localhost:3000/api/products/1
+Content-Type: application/json
+
+{
+    "name": "Camiseta Dry-fit Premium",
+    "price": "5000",
+    "stock": 24
+}
+
+### Delete 
+DELETE http://localhost:3000/api/products/1
